@@ -1,0 +1,16 @@
+# Example configuration file.
+# Copy this file to config.properties and set your local database login/password.
+
+# postgres or sqlserver
+activeDb=postgres
+
+# PostgreSQL connection
+postgres.url=jdbc:postgresql://localhost:5432/study_local?currentSchema=lost_found
+postgres.user=postgres
+postgres.password=your_postgres_password
+
+# SQL Server connection
+# If you use another port, replace 14330 with your local SQL Server port.
+sqlserver.url=jdbc:sqlserver://127.0.0.1:14330;databaseName=LostFoundDB;encrypt=false;trustServerCertificate=true
+sqlserver.user=lf_java
+sqlserver.password=12345
